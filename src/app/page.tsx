@@ -112,7 +112,8 @@ export default function HomePage() {
             </h1>
             <p data-reveal style={delay(160)} className="mt-6 max-w-[34rem] text-lg leading-relaxed text-ink-2">
               CogniCore is a shared memory for Claude, ChatGPT and coding agents. Tell it once — your project, your
-              preferences, where you stopped — and every new chat starts already knowing.
+              preferences, where you stopped — then ask your AI to recall it. In Claude Code and Codex, a local plugin
+              resumes automatically.
             </p>
             <div data-reveal style={delay(240)} className="mt-9 flex flex-wrap gap-3">
               <ButtonLink href="/connect" size="lg">

@@ -6,7 +6,7 @@ export const site = {
   url: "https://www.cognicoree.tech",
   tagline: "Memory that follows you between AI apps",
   description:
-    "CogniCore gives Claude, ChatGPT and coding agents like Claude Code and Codex a shared memory, so every new chat picks up where the last one stopped.",
+    "CogniCore gives Claude, ChatGPT and coding agents like Claude Code and Codex a shared memory: ask your AI to recall what you saved. The local Claude Code and Codex plugin resumes automatically.",
   /** Latest release on PyPI, and its date (CHANGELOG.md). */
   version: "0.13.0",
   releaseDate: "2026-11-11",

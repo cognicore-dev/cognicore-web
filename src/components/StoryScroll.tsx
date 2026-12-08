@@ -17,7 +17,7 @@ const steps = [
   },
   {
     title: "Pick up anywhere",
-    body: "Open a new chat, in the same app or a different one, and it starts with what matters instead of a blank page.",
+    body: "Open a new chat, in the same app or a different one, and ask it to recall what you saved. In Claude Code and Codex, the local plugin resumes automatically.",
   },
 ];
 
@@ -183,7 +183,7 @@ function ResumeScreen({ on }: { on: boolean }) {
         </Appear>
         <Appear on={on} delay={600} className="flex justify-end">
           <p className="max-w-[85%] rounded-2xl rounded-br-md bg-sunken px-4 py-2.5 text-ink">
-            Help me plan launch week.
+            Recall my plans and help me plan launch week.
           </p>
         </Appear>
         <Appear on={on} delay={1200}>

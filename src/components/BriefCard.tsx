@@ -181,8 +181,8 @@ export function BriefCard() {
       </div>
 
       <figcaption className="sr-only">
-        An example of the short brief CogniCore gives a new chat: the goal, where you stopped, what was decided, and
-        what comes next.
+        An example of the short brief CogniCore returns when you ask to resume: the goal, where you stopped, what was
+        decided, and what comes next.
       </figcaption>
     </figure>
   );
