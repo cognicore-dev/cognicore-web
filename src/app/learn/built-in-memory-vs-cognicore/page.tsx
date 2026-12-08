@@ -45,9 +45,9 @@ export default function BuiltInVsSharedGuide() {
           to it and read from it.
         </p>
         <p>
-          CogniCore is that layer. In chat apps, you add one connector URL and sign in with {mcp.signIn}. In Claude Code
-          and Codex, a local plugin saves sessions automatically. The memory belongs to your sign-in, not to any one
-          app.
+          CogniCore is that layer. In chat apps, you add one connector URL, sign in with {mcp.signIn}, and decide when
+          to save or recall. In Claude Code and Codex, a local plugin saves sessions automatically. The memory belongs
+          to your sign-in, not to any one app.
         </p>
       </DocSection>
 

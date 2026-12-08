@@ -30,7 +30,7 @@ const pickers = [
 
 const prompts = [
   { say: "Remember that I like short answers with bullet points.", does: "Saves a preference you'll keep everywhere." },
-  { say: "Save where we are on this project so I can continue later.", does: "Saves a summary of the current chat." },
+  { say: "Save where we are on this project so I can continue later.", does: "Saves a handoff of the current work." },
   { say: "Resume my last session.", does: "Brings back the goal, progress and next steps." },
   { say: "What do you remember about my pricing page?", does: "Searches your memory." },
   { say: "Show me everything you've saved.", does: "Lists your memories, newest first." },

@@ -58,9 +58,10 @@ export function llmsFullTxt() {
   const facts = `## Facts
 
 - Memory for the Claude Code and Codex plugin stays on your computer in ~/.cognicore/mcp (SQLite) unless you turn on sync.
-- Saving a session makes no model calls: hooks capture it from the agent's own transcript.
+- In the local plugin, saving a session makes no model calls: hooks capture it from the agent's own transcript.
+- Only the local plugin for Claude Code and Codex saves and resumes sessions automatically. With the hosted connector (Claude, ChatGPT, the cognicore-memory plugin and other MCP apps) you decide when to remember, save or recall.
 - No vector database, embedding server or API key is needed. Search is full-text (BM25).
-- The hosted server has ${mcp.tools} MCP tools, and each account gets its own database.
+- The hosted server has ${mcp.tools} MCP tools (memory 5, sessions 2, documents 3), and each account gets its own database. Team, experience, Figma and ElevenLabs tools are opt-in for self-hosted servers only.
 - Measured on ${bench.handoff.date} (${bench.handoff.setup}): the brief at the next session start was ${bench.handoff.briefTokens} tokens, memory was ready ${bench.handoff.readyAfter} after a session ended, and the 3-task benchmark used ${bench.handoff.newTokensRange} new tokens including background work. Method: ${links.docs.transferAudit}
 - LongMemEval strict R@5, multi-hop adapter vs zero-shot baseline: ${bench.longMemEval
     .map((r) => `${r.window} ${r.multiHop} vs ${r.baseline}`)

@@ -6,12 +6,12 @@ export const site = {
   url: "https://www.cognicoree.tech",
   tagline: "Memory that follows you between AI apps",
   description:
-    "CogniCore gives Claude, ChatGPT and coding agents like Claude Code and Codex a shared memory, so every new chat picks up where the last one stopped.",
+    "CogniCore gives Claude, ChatGPT and coding agents like Claude Code and Codex a shared memory: ask your AI to recall what you saved. The local Claude Code and Codex plugin resumes automatically.",
   /** Latest release on PyPI, and its date (CHANGELOG.md). */
   version: "0.13.0",
   releaseDate: "2026-11-11",
   /** Date the site's content was last checked against the repository. */
-  contentUpdated: "2026-11-24",
+  contentUpdated: "2026-12-05",
   pythonVersions: "3.10, 3.11 or 3.12",
   operatingSystems: "Windows, macOS, Linux",
 } as const;
@@ -50,6 +50,7 @@ export const links = {
     examples: "https://github.com/cognicore-dev/cognicore-env/tree/main/examples",
     contributing: "https://github.com/cognicore-dev/cognicore-env/blob/main/CONTRIBUTING.md",
     privacySource: "https://github.com/cognicore-dev/cognicore-env/blob/main/PRIVACY.md",
+    historySync: "https://github.com/cognicore-dev/cognicore-env/blob/main/docs/history.md#sync-history-across-devices",
   },
 } as const;
 
@@ -57,7 +58,8 @@ export const links = {
 export const mcp = {
   url: "https://mcp.cognicoree.tech/mcp/stream",
   // /health links were removed on purpose until the server's health output is reduced.
-  tools: 31,
+  /** docs/mcp-tools.md: offered by default on the hosted server (Memory 5, Sessions 2, Documents 3). */
+  tools: 10,
   signIn: "Google or GitHub",
 } as const;
 
@@ -82,6 +84,7 @@ export const bench = {
     setup:
       "three small coding tasks, one run each, on Claude Code 2.1.316 (Sonnet), Codex CLI 0.164 and claude-mem 15.7.0",
     briefTokens: "380–510",
+    /** Local plugin only (Claude Code and Codex hooks). Label it that way wherever it is shown. */
     briefTokensApprox: "~450",
     claudeMemBriefTokens: "1,050–1,110",
     newTokensRange: "53k–60k",
@@ -148,7 +151,7 @@ export const guides = [
     short: "Built-in vs shared memory",
     description:
       "The difference between the memory inside one AI app and a memory layer that Claude, ChatGPT, Claude Code, Codex and Cursor share, and how to inspect and delete it.",
-    updated: "2026-11-24",
+    updated: "2026-12-05",
   },
 ] as const;
 
@@ -163,11 +166,11 @@ export const nav = [
 
 /** Every page, for the sitemap and llms.txt. `updated` is when its content last changed. */
 export const pages = [
-  { path: "", title: "Home", updated: "2026-11-24" },
+  { path: "", title: "Home", updated: "2026-12-05" },
   { path: "/connect", title: "Connect CogniCore to Claude and ChatGPT", updated: "2026-11-24" },
-  { path: "/developers", title: "Developer documentation", updated: "2026-11-24" },
-  { path: "/faq", title: "Frequently asked questions", updated: "2026-11-24" },
+  { path: "/developers", title: "Developer documentation", updated: "2026-12-05" },
+  { path: "/faq", title: "Frequently asked questions", updated: "2026-12-05" },
   { path: "/learn", title: "Guides", updated: "2026-11-24" },
   ...guides.map((g) => ({ path: `/learn/${g.slug}`, title: g.title, updated: g.updated })),
-  { path: "/privacy", title: "Privacy policy", updated: "2026-11-24" },
+  { path: "/privacy", title: "Privacy policy", updated: "2026-12-05" },
 ] as const;
