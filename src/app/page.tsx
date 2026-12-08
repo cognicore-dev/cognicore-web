@@ -56,12 +56,12 @@ const stats = [
   {
     value: bench.handoff.briefTokensApprox,
     unit: "tokens",
-    label: `for the brief a new session starts with (${bench.handoff.briefTokens} measured)`,
+    label: `for the local plugin's brief at the start of a new Claude Code or Codex session (${bench.handoff.briefTokens} measured)`,
   },
   {
     value: "~1",
     unit: "second",
-    label: "until a finished session is ready to resume",
+    label: "until a finished Claude Code or Codex session is ready to resume",
   },
   {
     value: "0",

@@ -121,7 +121,8 @@ export default function DevelopersPage() {
           <CodeBlock label="claude code" code={`${install.pluginMarketplace}\n${install.plugin}`} />
           <p>
             The same marketplace also has {c("cognicore-memory")}, a plugin that connects Claude Code to the hosted
-            server instead of keeping memory locally ({c(install.memoryPlugin)}). Details:{" "}
+            server instead of keeping memory locally ({c(install.memoryPlugin)}). It has no hooks: you decide when to
+            remember, save or recall. Details:{" "}
             <a href={links.docs.plugin} target="_blank" rel="noreferrer">
               plugins/cognicore
             </a>{" "}
@@ -277,22 +278,16 @@ export default function DevelopersPage() {
           <Table
             head={["Group", "Tools", "What it covers"]}
             rows={[
-              ["Memory", "8", "Remember, recall, list, forget, stats, compress context, save and resume sessions"],
-              [
-                "Experiences",
-                "5",
-                "Record what was tried, what failed and what worked; verify with evidence; check it still applies",
-              ],
-              ["Figma", "6", "Sync design tokens and components, and track which code implements them"],
-              ["ElevenLabs preferences", "5", "Store voice settings and feedback, and recommend from past outcomes"],
-              ["Cognitive Fabric", "2", "Turn stored knowledge into rules for a named tool and task"],
-              [
-                "Marketplace (experimental)",
-                "5",
-                "List memories for other signed-in users to copy. No real money is involved",
-              ],
+              ["Memory", "5", "Remember, recall, list, forget and stats"],
+              ["Sessions", "2", "Save a handoff of the current work and resume it later, in this or another app"],
+              ["Documents", "3", "Add, list and remove PDF, image, text or Markdown files that recall can search"],
             ]}
           />
+          <p>
+            Each tool runs only when your app calls it, so you decide when to remember, save or recall. Team,
+            experience, Figma and ElevenLabs tools are opt-in for self-hosted servers only; the hosted server does not
+            offer them.
+          </p>
           <p>
             Full reference, with what each tool reads, changes or sends elsewhere:{" "}
             <a href={links.docs.tools} target="_blank" rel="noreferrer">
@@ -338,7 +333,10 @@ runtime.execute(my_agent, task="Fix the login bug")`}
             head={["Capability", "What it does"]}
             rows={[
               ["Memory", "Store experiences and recall them by meaning, across sessions and processes"],
-              ["Session handoff", "Save a session automatically and resume it in any agent"],
+              [
+                "Session handoff",
+                "Save a session and resume it in any agent; the local plugin's hooks do this automatically",
+              ],
               ["Reflection", "Derive lessons from repeated failures and surface them before the next attempt"],
               ["Safety", "Block prompt injection and jailbreak attempts before they reach your agent"],
               ["Replay & time travel", "Every decision is recorded. Replay a past run, or branch from any step"],

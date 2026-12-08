@@ -28,7 +28,7 @@ export const homeFaqs: Faq[] = [
 export const faqs: Faq[] = [
   {
     q: "What is CogniCore?",
-    a: "CogniCore is an open-source memory layer for AI apps and coding agents. In Claude, ChatGPT and other MCP apps you save and recall memories through a hosted connector. In Claude Code and Codex, a local plugin saves each session automatically and gives the next one a short brief of the goal, open tasks, decisions and exact values.",
+    a: "CogniCore is an open-source memory layer for AI apps and coding agents. In Claude, ChatGPT and other MCP apps you save and recall memories through a hosted connector, and you decide when to remember, save or recall. In Claude Code and Codex, a local plugin saves each session automatically and gives the next one a short brief of the goal, open tasks, decisions and exact values.",
   },
   {
     q: "Which apps does it work with?",
@@ -52,7 +52,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "Does saving a session call an AI model?",
-    a: "No. The plugin's hooks save each Claude Code or Codex session from the agent's own transcript with rules, not model calls. AI compression of long sessions is optional. If you sync sessions to the hosted server, it may send the redacted handoff (not the transcript) to Sarvam AI to shorten it.",
+    a: "No. The plugin's hooks save each Claude Code or Codex session from the agent's own transcript with rules, not model calls. AI compression of long sessions is optional. If you turn on sync with the optional cognicore login, the hosted service currently uses Sarvam AI to shorten long synced handoffs: it sends the redacted handoff, not the transcript. Tool calls made in claude.ai, ChatGPT or other apps are never sent to Sarvam AI.",
   },
   {
     q: "What does the plugin read from my sessions?",
@@ -68,11 +68,11 @@ export const faqs: Faq[] = [
   },
   {
     q: "What does the hosted service collect?",
-    a: "Your sign-in ID (a Google account ID, or a GitHub user ID and username), what you ask it to remember, and server logs that are deleted after 14 days. We do not sell your data, show ads, use analytics trackers or use your data to train AI models.",
+    a: "Your sign-in ID (a Google account ID, or a GitHub user ID and username), what you ask it to remember or save (memories, session handoffs and documents you add), and server logs that are deleted after 14 days. We do not sell your data, show ads, use analytics trackers or use your data to train AI models.",
   },
   {
     q: "Which tools does the hosted server have?",
-    a: `${mcp.tools} tools in six groups: memory and sessions, experiences, Figma, ElevenLabs preferences, Cognitive Fabric, and an experimental marketplace with no real money involved. Each tool is labelled as read, write, delete or external, so your app can ask before it runs.`,
+    a: `${mcp.tools} tools in three groups: memory (remember, recall, list, forget and stats), sessions (save and resume a handoff) and documents (add, list and remove PDF, image, text or Markdown files). Each tool runs only when your app calls it, and each is labelled as read, write or delete, so your app can ask before it runs. Team, experience, Figma and ElevenLabs tools are opt-in for self-hosted servers only.`,
   },
   {
     q: "What do I need to install the coding-agent plugin?",
